@@ -1,6 +1,6 @@
 Welcome to the proof-of-concept wiki!
 
-Deze sprint maak een ik GenZ engagement platform voor de opdrachtgever PLUS 
+Deze sprint maak ik een 'GenZ engagement platform' voor de opdrachtgever PLUS. 
 
 
 # definitions of done
